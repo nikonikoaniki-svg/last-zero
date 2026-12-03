@@ -1,6 +1,6 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ラストゼロメーカー Ver.2.8 | LAST ZERO</title><meta name="description" content="最後の０が、すべてを変える。ラストゼロの作品を作成し、画像として保存・共有できる無料メーカー。"><meta name="theme-color" content="#ffffff"><style>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ラストゼロメーカー Ver.3.1 | LAST ZERO</title><meta name="description" content="最後の０が、すべてを変える。ラストゼロの作品を作成し、画像として保存・コピー・共有できる無料メーカー。"><meta name="theme-color" content="#ffffff"><style>
 :root{color-scheme:light;--bg:#ffffff;--fg:#202124;--muted:#5b5c63;--line:#b7b7bf;--frame:#55565d;--red:#c92335;--ui:#f3efe5;--ink:#252522}
-*{box-sizing:border-box}body{margin:0;background:var(--ui);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;-webkit-text-size-adjust:100%}main{width:min(100%,560px);margin:auto;height:100vh;height:100svh;min-height:535px;padding:8px 12px max(8px,env(safe-area-inset-bottom));display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:8px}header{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:7px}h1{font-size:clamp(14px,4vw,21px);margin:0;letter-spacing:.015em;white-space:nowrap}h1 span{color:#c92335}.tools{display:flex;gap:5px;flex-shrink:0}button,input{font:inherit}button{cursor:pointer;touch-action:manipulation}.tools button{font-size:12px;line-height:1;border:1px solid #827d71;border-radius:999px;padding:7px 9px;background:#fffdf7;color:#302e29;font-weight:600}.fields{display:grid;gap:4px;padding:8px;background:#fffdf9;border:1px solid #928d80;border-radius:10px}.fieldrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,34%);gap:7px;align-items:center}.fieldrow input{min-width:0;width:100%;height:30px;border:1px solid #d8d3c9;border-radius:5px;background:#fff;color:#242424;font-size:16px;padding:3px 7px;outline:none;line-height:1.2}.fieldrow input:focus{border-color:#b54a43;box-shadow:0 0 0 1px #b54a43}.fieldrow input::placeholder{color:#8a8882}.num{text-align:right}.ending{display:grid;grid-template-columns:25px minmax(0,1fr);gap:3px;align-items:center}.fixed{font-size:21px;line-height:30px;text-align:center;color:#c92335;font-weight:800}.ending input{text-align:right}.previewArea{min-height:0;min-width:0;display:grid;place-items:center;container-type:size}.stage{position:relative;width:min(100%,calc(100vh - 320px));width:min(100cqw,100cqh);max-width:100%;aspect-ratio:1/1;background:var(--bg);box-shadow:0 2px 7px #0002;overflow:hidden}.stage svg{display:block;width:100%;height:100%}.palette{display:flex;justify-content:center;align-items:center;gap:10px;margin:0 0 8px}.colorBtn{width:29px;height:29px;flex:0 0 29px;display:grid;place-items:center;border:none;background:transparent;border-radius:50%;padding:3px}.colorBtn::before{content:"";display:block;width:23px;height:23px;border-radius:50%;background:var(--sw);border:1px solid #8e8b83}.colorBtn[aria-pressed="true"]{outline:2px solid #8a7565;outline-offset:1px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.actions button{font-size:14px;min-height:39px;border:1px solid #8e8779;border-radius:10px;background:transparent;color:#454037;font-weight:700}.actions button.primary{background:#2e2d2b;color:white;border-color:#2e2d2b}#message{font-size:11px;color:#a52d30;min-height:14px;text-align:center;margin:4px 0 0;line-height:1.2}#saveImage{display:block;width:min(100% - 24px,540px);height:auto;margin:12px auto 24px;aspect-ratio:1}#saveImage[hidden]{display:none!important}@media(max-width:350px){main{padding-left:8px;padding-right:8px}.palette{gap:7px}.tools button{padding:6px 7px}}@supports not (width:1cqh){.stage{width:min(100%,calc(100vh - 320px));}} 
+*{box-sizing:border-box}body{margin:0;background:var(--ui);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;-webkit-text-size-adjust:100%}main{width:min(100%,560px);margin:auto;height:100vh;height:100svh;min-height:535px;padding:8px 12px max(8px,env(safe-area-inset-bottom));display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:8px}header{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:7px}h1{font-size:clamp(14px,4vw,21px);margin:0;letter-spacing:.015em;white-space:nowrap}h1 span{color:#c92335}.tools{display:flex;gap:5px;flex-shrink:0}button,input{font:inherit}button{cursor:pointer;touch-action:manipulation}.tools button{font-size:12px;line-height:1;border:1px solid #827d71;border-radius:999px;padding:7px 9px;background:#fffdf7;color:#302e29;font-weight:600}.fields{display:grid;gap:4px;padding:8px;background:#fffdf9;border:1px solid #928d80;border-radius:10px}.fieldrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,34%);gap:7px;align-items:center}.fieldrow input{min-width:0;width:100%;height:30px;border:1px solid #d8d3c9;border-radius:5px;background:#fff;color:#242424;font-size:16px;padding:3px 7px;outline:none;line-height:1.2}.fieldrow input:focus{border-color:#b54a43;box-shadow:0 0 0 1px #b54a43}.fieldrow input::placeholder{color:#8a8882}.num{text-align:right}.ending{display:grid;grid-template-columns:25px minmax(0,64px);gap:3px;align-items:center;justify-content:end}.fixed{font-size:21px;line-height:30px;text-align:center;color:#c92335;font-weight:800}.ending input{text-align:right}.previewArea{min-height:0;min-width:0;display:grid;place-items:center;container-type:size}.stage{position:relative;width:min(100%,calc(100vh - 320px));width:min(100cqw,100cqh);max-width:100%;aspect-ratio:1/1;background:var(--bg);box-shadow:0 2px 7px #0002;overflow:hidden}.stage svg{display:block;width:100%;height:100%}.stage #previewImage{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;-webkit-touch-callout:default;user-select:auto}.palette{display:flex;justify-content:center;align-items:center;gap:10px;margin:0 0 8px}.colorBtn{width:29px;height:29px;flex:0 0 29px;display:grid;place-items:center;border:none;background:transparent;border-radius:50%;padding:3px}.colorBtn::before{content:"";display:block;width:23px;height:23px;border-radius:50%;background:var(--sw);border:1px solid #8e8b83}.colorBtn[aria-pressed="true"]{outline:2px solid #8a7565;outline-offset:1px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.actions button{font-size:14px;min-height:39px;border:1px solid #8e8779;border-radius:10px;background:transparent;color:#454037;font-weight:700}.actions button.primary{background:#2e2d2b;color:white;border-color:#2e2d2b}.actions.mainActions{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.actions.mainActions button{min-width:0;padding:4px 2px;font-size:clamp(11px,3.2vw,14px);white-space:nowrap}#message{font-size:11px;color:#a52d30;min-height:14px;text-align:center;margin:4px 0 0;line-height:1.2}#saveImage{display:block;width:min(100% - 24px,540px);height:auto;margin:12px auto 24px;aspect-ratio:1}#saveImage[hidden]{display:none!important}@media(max-width:350px){main{padding-left:8px;padding-right:8px}.palette{gap:7px}.tools button{padding:6px 7px}}@supports not (width:1cqh){.stage{width:min(100%,calc(100vh - 320px));}} 
 
 [hidden]{display:none!important}.shareOverlay{position:fixed;inset:0;background:#0007;z-index:10;display:grid;align-items:end;justify-items:center;padding:12px}.shareBox{width:min(100%,500px);max-height:90vh;overflow:auto;background:#fffdf7;color:#252522;border-radius:16px;padding:18px;box-shadow:0 4px 28px #0004}.shareBox h2{font-size:18px;margin:0 0 8px}.shareBox p{font-size:13px;line-height:1.6;margin:8px 0}.shareBox .actions{margin:10px 0}.shareBox a{display:grid;place-items:center;text-align:center;text-decoration:none;color:#252522;border:1px solid #8e8779;border-radius:10px;padding:10px 4px;font-size:14px;font-weight:700}.shareBox img{display:block;width:min(100%,220px);margin:8px auto;aspect-ratio:1}.shareBox .closeShare{width:100%;min-height:38px;border:0;background:#e7e1d4;border-radius:8px;font-weight:700;color:#252522}
 </style></head><body><main><section><header><h1>LAST ZER<span>O</span> MAKER</h1><div class="tools"><button id="sample" type="button">作品例</button><button id="clear" type="button">新規作成</button></div></header><div class="fields" aria-label="作品入力欄">
@@ -21,7 +21,7 @@
 <text id="p_last" x="84" y="900" font-size="81" font-weight="800">母自身の写真</text>
 <text id="p_zero" x="932" y="900" text-anchor="end" font-size="88" font-weight="800" fill="#c92335">0</text><text id="p_unit" x="996" y="900" text-anchor="end" font-size="64" font-weight="700" fill="#202124">枚</text>
 <text id="art_hashtag" x="84" y="1026" font-size="38" fill="#5b5c63">#ラストゼロ</text><text id="p_author" x="996" y="1026" font-size="38" text-anchor="end" fill="#5b5c63"></text>
-</svg></div></section><section><div class="palette" aria-label="背景色を選ぶ" role="group">
+</svg><img id="previewImage" hidden alt="完成作品（右クリックで画像をコピー）" width="1080" height="1080" draggable="true"></div></section><section><div class="palette" aria-label="背景色を選ぶ" role="group">
       <button type="button" class="colorBtn" data-theme="white" aria-label="白背景" aria-pressed="true" style="--sw:#ffffff"></button>
       <button type="button" class="colorBtn" data-theme="yellow" aria-label="黄色背景" aria-pressed="false" style="--sw:#fff4ce"></button>
       <button type="button" class="colorBtn" data-theme="red" aria-label="赤背景" aria-pressed="false" style="--sw:#fce4e5"></button>
@@ -29,7 +29,7 @@
       <button type="button" class="colorBtn" data-theme="green" aria-label="緑背景" aria-pressed="false" style="--sw:#e6f2e5"></button>
       <button type="button" class="colorBtn" data-theme="purple" aria-label="紫背景" aria-pressed="false" style="--sw:#f0e7fa"></button>
       <button type="button" class="colorBtn" data-theme="black" aria-label="黒背景" aria-pressed="false" style="--sw:#101010"></button>
-    </div><div class="actions"><button type="button" id="download" class="primary">画像を保存</button><button type="button" id="post">投稿する</button></div><p id="message" role="status" aria-live="polite">入力が反映されない場合はブラウザで開いてください。</p></section></main><img id="saveImage" hidden alt="保存用作品画像"><div id="shareOverlay" class="shareOverlay" hidden><section class="shareBox" role="dialog" aria-modal="true" aria-labelledby="shareTitle"><h2 id="shareTitle">SNSに投稿する</h2><p id="shareGuide">画像を保存して、投稿先で添付してください。</p><img id="sharePreview" alt="投稿用作品画像"><div class="actions"><button id="nativeShare" type="button" class="primary" hidden>画像を共有</button><button id="shareSave" type="button">画像を保存</button><button id="copy" type="button">本文をコピー</button><a id="xLink" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet">Xで投稿</a><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagramを開く</a></div><p id="shareStatus" role="status" aria-live="polite"></p><button id="closeShare" class="closeShare" type="button">閉じる</button></section></div><script>
+    </div><div class="actions mainActions"><button type="button" id="download" class="primary">画像を保存</button><button type="button" id="copyImage">画像をコピー</button><button type="button" id="post">投稿する</button></div><p id="message" role="status" aria-live="polite">入力が反映されない場合はブラウザで開いてください。</p></section></main><img id="saveImage" hidden alt="保存用作品画像"><div id="shareOverlay" class="shareOverlay" hidden><section class="shareBox" role="dialog" aria-modal="true" aria-labelledby="shareTitle"><h2 id="shareTitle">SNSに投稿する</h2><p id="shareGuide">画像を保存して、投稿先で添付してください。</p><img id="sharePreview" alt="投稿用作品画像"><div class="actions"><button id="nativeShare" type="button" class="primary" hidden>画像を共有</button><button id="shareSave" type="button">画像を保存</button><button id="copy" type="button">本文をコピー</button><a id="xLink" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet">Xで投稿</a><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagramを開く</a></div><p id="shareStatus" role="status" aria-live="polite"></p><button id="closeShare" class="closeShare" type="button">閉じる</button></section></div><script>
 'use strict';
 const ids=['title','a1','n1','a2','n2','a3','n3','last','unit','author'];
 const $=id=>document.getElementById(id);
@@ -56,7 +56,7 @@ function applyTheme(key){
   $('art').setAttribute('fill',t.fg);$('art_bg').setAttribute('fill',t.bg);$('art_frame').setAttribute('stroke',t.frame);$('art_rules').setAttribute('stroke',t.line);
   for(const id of ['art_tagline','art_hashtag','p_author'])$(id).setAttribute('fill',t.muted);
   for(const id of ['art_logo_zero','p_zero'])$(id).setAttribute('fill',t.red);$('p_unit').setAttribute('fill',t.fg);
-  document.querySelectorAll('.colorBtn').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.theme===key)));$('saveImage').hidden=true;
+  document.querySelectorAll('.colorBtn').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.theme===key)));$('saveImage').hidden=true;queuePreview();
 }
 function data(){ return Object.fromEntries(ids.map(k=>[k,$(k).value.trim()])); }
 function check(){
@@ -71,8 +71,8 @@ function check(){
 // Separate form, single SVG for the preview and PNG export.
 const configs={title:[102,912],a1:[68,622],n1:[64,256],a2:[68,622],n2:[64,256],a3:[68,622],n3:[64,256],last:[81,672],unit:[64,176],author:[38,450]};
 function fit(id,str,size,max){const e=$('p_'+id);e.textContent=str;e.setAttribute('font-size',size);let w=e.getComputedTextLength();if(w>max){size=Math.max(1,Math.floor(size*max/w));e.setAttribute('font-size',size);w=e.getComputedTextLength();}return w;}
-function draw(){const d=data();for(const id of ids){const [size,max]=configs[id];const w=fit(id,d[id],size,max);if(id==='unit')$('p_zero').setAttribute('x',996-w);}}
-function svgMarkup(){draw();return new XMLSerializer().serializeToString($('art'));}
+function draw(){const d=data();for(const id of ids){const [size,max]=configs[id];const w=fit(id,d[id],size,max);if(id==='unit')$('p_zero').setAttribute('x',996-w);}queuePreview();}
+function svgMarkup(){return new XMLSerializer().serializeToString($('art'));}
 async function makePng(){
   const svg=svgMarkup();
   const url='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
@@ -82,6 +82,35 @@ async function makePng(){
   const ctx=c.getContext('2d'); ctx.drawImage(img,0,0,1080,1080);
   return c.toDataURL('image/png');
 }
+// Render the live artwork as a real PNG image for the native image context menu.
+let previewVersion=0, previewTimer=null, previewPng='';
+function queuePreview(){
+  const version=++previewVersion;
+  clearTimeout(previewTimer);previewPng='';$('previewImage').hidden=true;
+  previewTimer=setTimeout(async()=>{
+    try{
+      const png=await makePng();
+      if(version!==previewVersion)return;
+      const img=new Image();img.src=png;
+      if(img.decode)await img.decode();
+      else if(!img.complete)await new Promise((res,rej)=>{img.onload=res;img.onerror=rej;});
+      if(version!==previewVersion)return;
+      const el=$('previewImage');el.src=png;el.hidden=false;previewPng=png;
+    }catch(e){if(version===previewVersion)$('previewImage').hidden=true;}
+  },50);
+}
+function pngBlob(url){const raw=atob(url.split(',')[1]);return new Blob([Uint8Array.from(raw,c=>c.charCodeAt(0))],{type:'image/png'});}
+$('copyImage').addEventListener('click',async()=>{
+  const err=check();if(err){setMessage(err);return;}
+  const fallback='完成画像を右クリック（スマホは長押し）して「画像をコピー」を選んでください。';
+  if(!navigator.clipboard?.write||typeof ClipboardItem==='undefined'){setMessage(fallback);return;}
+  try{
+    // Invoke write during the click itself, including on Safari.
+    const content=previewPng?pngBlob(previewPng):makePng().then(pngBlob);
+    await navigator.clipboard.write([new ClipboardItem({'image/png':content})]);
+    setMessage('画像をコピーしました。貼り付け先で Ctrl+V（Macは⌘+V）を押してください。');
+  }catch(e){setMessage(fallback);}
+});
 function setMessage(s=''){ $('message').textContent=s; $('shareStatus').textContent=s; }
 ids.forEach(id=>{const el=$(id);el.addEventListener('input',()=>{draw();$('saveImage').hidden=true;setMessage('');});});
 document.querySelectorAll('.colorBtn').forEach(btn=>btn.addEventListener('click',()=>applyTheme(btn.dataset.theme)));

@@ -1,0 +1,119 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ラストゼロメーカー｜LAST ZERO MAKER</title><meta name="description" content="最後の０が、物語を変える。４行の物語を作成し、作品画像を保存・共有できるラストゼロメーカー。"><meta name="theme-color" content="#f3efe5"><style>
+:root{color-scheme:light;--bg:#101010;--fg:#f6f6f6;--muted:#b9b9bd;--line:#77777c;--frame:#a1a1a6;--red:#ff524d;--ui:#f3efe5;--ink:#252522}
+*{box-sizing:border-box}body{margin:0;background:var(--ui);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;-webkit-text-size-adjust:100%}main{width:min(100%,560px);margin:auto;height:100vh;height:100svh;min-height:535px;padding:8px 12px max(8px,env(safe-area-inset-bottom));display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:8px}header{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:7px}h1{font-size:clamp(14px,4vw,21px);margin:0;letter-spacing:.015em;white-space:nowrap}h1 span{color:#c92335}.tools{display:flex;gap:5px;flex-shrink:0}button,input{font:inherit}button{cursor:pointer;touch-action:manipulation}.tools button{font-size:12px;line-height:1;border:1px solid #827d71;border-radius:999px;padding:7px 9px;background:#fffdf7;color:#302e29;font-weight:600}.fields{display:grid;gap:4px;padding:8px;background:#fffdf9;border:1px solid #928d80;border-radius:10px}.fieldrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,34%);gap:7px;align-items:center}.fieldrow input{min-width:0;width:100%;height:30px;border:1px solid #d8d3c9;border-radius:5px;background:#fff;color:#242424;font-size:16px;padding:3px 7px;outline:none;line-height:1.2}.fieldrow input:focus{border-color:#b54a43;box-shadow:0 0 0 1px #b54a43}.fieldrow input::placeholder{color:#8a8882}.num{text-align:right}.ending{display:grid;grid-template-columns:25px minmax(0,1fr);gap:3px;align-items:center}.fixed{font-size:21px;line-height:30px;text-align:center;color:#c92335;font-weight:800}.ending input{text-align:right}.previewArea{min-height:0;min-width:0;display:grid;place-items:center;container-type:size}.stage{position:relative;width:min(100%,calc(100vh - 320px));width:min(100cqw,100cqh);max-width:100%;aspect-ratio:1/1;background:var(--bg);box-shadow:0 2px 7px #0002;overflow:hidden}.stage svg{display:block;width:100%;height:100%}.palette{display:flex;justify-content:center;align-items:center;gap:10px;margin:0 0 8px}.colorBtn{width:29px;height:29px;flex:0 0 29px;display:grid;place-items:center;border:none;background:transparent;border-radius:50%;padding:3px}.colorBtn::before{content:"";display:block;width:23px;height:23px;border-radius:50%;background:var(--sw);border:1px solid #8e8b83}.colorBtn[aria-pressed="true"]{outline:2px solid #8a7565;outline-offset:1px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.actions button{font-size:14px;min-height:39px;border:1px solid #8e8779;border-radius:10px;background:transparent;color:#454037;font-weight:700}.actions button.primary{background:#2e2d2b;color:white;border-color:#2e2d2b}#message{font-size:11px;color:#a52d30;min-height:14px;text-align:center;margin:4px 0 0;line-height:1.2}#saveImage{display:block;width:min(100% - 24px,540px);height:auto;margin:12px auto 24px;aspect-ratio:1}#saveImage[hidden]{display:none!important}@media(max-width:350px){main{padding-left:8px;padding-right:8px}.palette{gap:7px}.tools button{padding:6px 7px}}@supports not (width:1cqh){.stage{width:min(100%,calc(100vh - 320px));}} 
+
+[hidden]{display:none!important}.shareOverlay{position:fixed;inset:0;background:#0007;z-index:10;display:grid;align-items:end;justify-items:center;padding:12px}.shareBox{width:min(100%,500px);max-height:90vh;overflow:auto;background:#fffdf7;color:#252522;border-radius:16px;padding:18px;box-shadow:0 4px 28px #0004}.shareBox h2{font-size:18px;margin:0 0 8px}.shareBox p{font-size:13px;line-height:1.6;margin:8px 0}.shareBox .actions{margin:10px 0}.shareBox a{display:grid;place-items:center;text-align:center;text-decoration:none;color:#252522;border:1px solid #8e8779;border-radius:10px;padding:10px 4px;font-size:14px;font-weight:700}.shareBox img{display:block;width:min(100%,220px);margin:8px auto;aspect-ratio:1}.shareBox .closeShare{width:100%;min-height:38px;border:0;background:#e7e1d4;border-radius:8px;font-weight:700;color:#252522}
+</style></head><body><main><section><header><h1>LAST ZER<span>O</span> MAKER</h1><div class="tools"><button id="sample" type="button">作品例</button><button id="clear" type="button">新規作成</button></div></header><div class="fields" aria-label="作品入力欄">
+<div class="fieldrow"><input id="title" maxlength="36" value="母のアルバム" placeholder="タイトル" aria-label="タイトル"><input id="author" maxlength="28" placeholder="作者名（任意）" aria-label="作者名（任意）"></div>
+<div class="fieldrow"><input id="a1" maxlength="35" value="息子の写真" placeholder="1行目の項目" aria-label="1行目の項目"><input class="num" id="n1" maxlength="18" value="500枚" placeholder="数量・単位" aria-label="1行目の数量・単位"></div>
+<div class="fieldrow"><input id="a2" maxlength="35" value="孫の写真" placeholder="2行目の項目" aria-label="2行目の項目"><input class="num" id="n2" maxlength="18" value="800枚" placeholder="数量・単位" aria-label="2行目の数量・単位"></div>
+<div class="fieldrow"><input id="a3" maxlength="35" value="庭の花の写真" placeholder="3行目の項目" aria-label="3行目の項目"><input class="num" id="n3" maxlength="18" value="100枚" placeholder="数量・単位" aria-label="3行目の数量・単位"></div>
+<div class="fieldrow"><input id="last" maxlength="42" value="母自身の写真" placeholder="最後の項目" aria-label="最後の項目"><div class="ending"><span class="fixed">0</span><input id="unit" maxlength="12" value="枚" placeholder="単位" aria-label="最後の単位"></div></div></div></section><section class="previewArea" aria-label="完成プレビュー"><div class="stage" id="stage"><svg id="art" xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" preserveAspectRatio="xMidYMid meet" role="img" aria-label="ラストゼロ作品" font-family="Hiragino Sans, Yu Gothic, Meiryo, Noto Sans CJK JP, sans-serif" fill="#f6f6f6">
+<rect id="art_bg" width="1080" height="1080" fill="#101010"/><rect id="art_frame" x="20" y="20" width="1040" height="1040" fill="none" stroke="#a1a1a6" stroke-width="5"/>
+<text x="540" y="92" font-family="Arial, sans-serif" font-size="70" font-weight="900" text-anchor="middle">LAST ZER<tspan id="art_logo_zero" fill="#ff524d">O</tspan></text>
+<text id="art_tagline" x="540" y="148" font-size="42" font-weight="700" fill="#b9b9bd" text-anchor="middle">最後の０が、物語を変える。</text>
+<path id="art_rules" d="M84 188H996 M84 704H996 M84 930H996" stroke="#414145" stroke-width="2" fill="none"/>
+<text id="p_title" x="540" y="287" font-weight="700" font-size="68" text-anchor="middle">母のアルバム</text>
+<text id="p_a1" x="84" y="404" font-size="45">息子の写真</text><text id="p_n1" x="996" y="404" font-size="49" font-weight="700" text-anchor="end">500枚</text>
+<text id="p_a2" x="84" y="522" font-size="45">孫の写真</text><text id="p_n2" x="996" y="522" font-size="49" font-weight="700" text-anchor="end">800枚</text>
+<text id="p_a3" x="84" y="640" font-size="45">庭の花の写真</text><text id="p_n3" x="996" y="640" font-size="49" font-weight="700" text-anchor="end">100枚</text>
+<!-- Final item and amount use the same two-column alignment as the preceding rows. Explicit alphabetic baselines avoid platform-specific centering. -->
+<text id="p_last" x="84" y="825" font-size="54" font-weight="700">母自身の写真</text>
+<text id="p_zero" x="947" y="825" text-anchor="end" font-size="67" font-weight="800" fill="#ff524d">0</text><text id="p_unit" x="996" y="825" text-anchor="end" font-size="49" font-weight="700" fill="#f6f6f6">枚</text>
+<text id="art_hashtag" x="84" y="1010" font-size="29" fill="#b9b9bd">#ラストゼロ</text><text id="p_author" x="996" y="1010" font-size="29" text-anchor="end" fill="#b9b9bd"></text>
+</svg></div></section><section><div class="palette" aria-label="背景色を選ぶ" role="group">
+      <button type="button" class="colorBtn" data-theme="black" aria-label="黒背景" aria-pressed="true" style="--sw:#101010"></button>
+      <button type="button" class="colorBtn" data-theme="white" aria-label="白背景" aria-pressed="false" style="--sw:#ffffff"></button>
+      <button type="button" class="colorBtn" data-theme="yellow" aria-label="黄色背景" aria-pressed="false" style="--sw:#fff4ce"></button>
+      <button type="button" class="colorBtn" data-theme="red" aria-label="赤背景" aria-pressed="false" style="--sw:#fce4e5"></button>
+      <button type="button" class="colorBtn" data-theme="blue" aria-label="青背景" aria-pressed="false" style="--sw:#e4f0fc"></button>
+      <button type="button" class="colorBtn" data-theme="green" aria-label="緑背景" aria-pressed="false" style="--sw:#e6f2e5"></button>
+      <button type="button" class="colorBtn" data-theme="purple" aria-label="紫背景" aria-pressed="false" style="--sw:#f0e7fa"></button>
+    </div><div class="actions"><button type="button" id="download" class="primary">画像を保存</button><button type="button" id="post">投稿する</button></div><p id="message" role="status" aria-live="polite">入力が反映されない場合はブラウザで開いてください。</p></section></main><img id="saveImage" hidden alt="保存用作品画像"><div id="shareOverlay" class="shareOverlay" hidden><section class="shareBox" role="dialog" aria-modal="true" aria-labelledby="shareTitle"><h2 id="shareTitle">SNSに投稿する</h2><p id="shareGuide">画像を保存して、投稿先で添付してください。</p><img id="sharePreview" alt="投稿用作品画像"><div class="actions"><button id="nativeShare" type="button" class="primary" hidden>画像を共有</button><button id="shareSave" type="button">画像を保存</button><button id="copy" type="button">本文をコピー</button><a id="xLink" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet">Xで投稿</a><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagramを開く</a></div><p id="shareStatus" role="status" aria-live="polite"></p><button id="closeShare" class="closeShare" type="button">閉じる</button></section></div><script>
+'use strict';
+const ids=['title','a1','n1','a2','n2','a3','n3','last','unit','author'];
+const $=id=>document.getElementById(id);
+const samples=[
+ ['母のアルバム','息子の写真','500枚','孫の写真','800枚','庭の花の写真','100枚','母自身の写真','枚',''],
+ ['金婚式','結婚生活','50年','夫婦げんか','1000回','離婚を考えたこと','100回','出会ったことへの後悔','回',''],
+ ['還暦の同窓会','医師','3人','会社社長','5人','大学教授','2人','肩書で呼び合った回数','回',''],
+ ['働き方改革','改革のための会議','30回','作成した報告書','200枚','改革に伴う残業','100時間','削減できた業務','件','']
+];
+let sampleIndex=0;
+const themes={
+ black:{bg:'#101010',fg:'#f6f6f6',muted:'#b9b9bd',line:'#77777c',frame:'#a1a1a6',red:'#ff524d'},
+ white:{bg:'#ffffff',fg:'#202124',muted:'#5b5c63',line:'#b7b7bf',frame:'#55565d',red:'#c92335'},
+ yellow:{bg:'#fff4ce',fg:'#352e20',muted:'#6b5b38',line:'#c6b575',frame:'#8d7844',red:'#c92335'},
+ red:{bg:'#fce4e5',fg:'#392529',muted:'#75535a',line:'#d1a4ab',frame:'#a96773',red:'#bd2035'},
+ blue:{bg:'#e4f0fc',fg:'#213349',muted:'#4e657e',line:'#a0bdd8',frame:'#688eaf',red:'#c92335'},
+ green:{bg:'#e6f2e5',fg:'#263b2b',muted:'#526b56',line:'#a4c0a5',frame:'#719475',red:'#c92335'},
+ purple:{bg:'#f0e7fa',fg:'#372a45',muted:'#695779',line:'#c2aed8',frame:'#9477ae',red:'#c92335'}
+};
+let currentTheme='black';
+function applyTheme(key){
+  currentTheme=key;const t=themes[key],st=$('stage').style;
+  for(const k of ['bg','fg','muted','line','frame','red'])st.setProperty('--'+k,t[k]);
+  $('art').setAttribute('fill',t.fg);$('art_bg').setAttribute('fill',t.bg);$('art_frame').setAttribute('stroke',t.frame);$('art_rules').setAttribute('stroke',t.line);
+  for(const id of ['art_tagline','art_hashtag','p_author'])$(id).setAttribute('fill',t.muted);
+  for(const id of ['art_logo_zero','p_zero'])$(id).setAttribute('fill',t.red);$('p_unit').setAttribute('fill',t.fg);
+  document.querySelectorAll('.colorBtn').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.theme===key)));$('saveImage').hidden=true;
+}
+function data(){ return Object.fromEntries(ids.map(k=>[k,$(k).value.trim()])); }
+function check(){
+  const d=data();
+  if(['title','a1','n1','a2','n2','a3','n3','last','unit'].some(k=>!d[k])) return 'タイトル、3行、最後の項目と単位を入力してください。';
+  for(let i=1;i<=3;i++){
+    const m=d['n'+i].normalize('NFKC').replace(/[\s,]/g,'').match(/[-+]?\d+(?:\.\d+)?/g);
+    if(!m || !m.some(x=>Number(x)!==0)) return `${i}行目には0以外の数字を含めてください。`;
+  }
+  return '';
+}
+// Separate form, single SVG for the preview and PNG export.
+const configs={title:[68,912],a1:[45,622],n1:[49,256],a2:[45,622],n2:[49,256],a3:[45,622],n3:[49,256],last:[54,672],unit:[49,176],author:[29,450]};
+function fit(id,str,size,max){const e=$('p_'+id);e.textContent=str;e.setAttribute('font-size',size);let w=e.getComputedTextLength();if(w>max){size=Math.max(1,Math.floor(size*max/w));e.setAttribute('font-size',size);w=e.getComputedTextLength();}return w;}
+function draw(){const d=data();for(const id of ids){const [size,max]=configs[id];const w=fit(id,d[id],size,max);if(id==='unit')$('p_zero').setAttribute('x',996-w);}}
+function svgMarkup(){draw();return new XMLSerializer().serializeToString($('art'));}
+async function makePng(){
+  const svg=svgMarkup();
+  const url='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+  const img=new Image();
+  await new Promise((res,rej)=>{img.onload=res;img.onerror=rej;img.src=url;});
+  const c=document.createElement('canvas'); c.width=1080; c.height=1080;
+  const ctx=c.getContext('2d'); ctx.drawImage(img,0,0,1080,1080);
+  return c.toDataURL('image/png');
+}
+function setMessage(s=''){ $('message').textContent=s; $('shareStatus').textContent=s; }
+ids.forEach(id=>{const el=$(id);el.addEventListener('input',()=>{draw();$('saveImage').hidden=true;setMessage('');});});
+document.querySelectorAll('.colorBtn').forEach(btn=>btn.addEventListener('click',()=>applyTheme(btn.dataset.theme)));
+$('sample').addEventListener('click',()=>{ sampleIndex=(sampleIndex+1)%samples.length; ids.forEach((id,i)=>$(id).value=samples[sampleIndex][i] ?? ''); draw(); $('saveImage').hidden=true; setMessage(''); });
+$('clear').addEventListener('click',()=>{ ids.forEach(id=>$(id).value=''); draw(); $('title').focus(); $('saveImage').hidden=true; setMessage(''); });
+$('download').addEventListener('click', async()=>{
+  const err=check(); if(err){setMessage(err); return;}
+  try{
+    const png=await makePng(); $('saveImage').src=png; $('saveImage').hidden=false;
+    const a=document.createElement('a'); a.href=png; a.download='LAST_ZERO_'+(($('title').value||'作品').replace(/[\\/:*?"<>|]/g,'_'))+'.png'; document.body.append(a); a.click(); a.remove();
+    setMessage('保存用画像を下に表示しました。長押しでも保存できます。');
+  }catch(e){ setMessage('PNGを生成できませんでした。JavaScriptを実行できるブラウザ環境でお試しください。'); }
+});
+$('copy').addEventListener('click', async()=>{
+  const err=check(); if(err){setMessage(err); return;}
+  const d=data();
+  const text=[d.title,`${d.a1}　${d.n1}`,`${d.a2}　${d.n2}`,`${d.a3}　${d.n3}`,`${d.last}　0${d.unit}`,d.author,'#ラストゼロ'].filter(Boolean).join('\n');
+  try{ await navigator.clipboard.writeText(text); setMessage('本文をコピーしました。'); }
+  catch(e){const t=document.createElement('textarea');t.value=text;t.style.position='fixed';t.style.left='-9999px';document.body.append(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}t.remove();setMessage(ok?'本文をコピーしました。':'コピーできませんでした。');}
+});
+
+// Generate the file before the final share gesture so iOS retains user activation.
+let shareFile=null, shareURL='', shareBusy=false;
+function postText(){return `${data().title}\n#ラストゼロ`;}
+function shareSupported(){try{return !!(shareFile && navigator.share && navigator.canShare && navigator.canShare({files:[shareFile]}));}catch(e){return false;}}
+function showShare(){ $('shareOverlay').hidden=false; $('nativeShare').hidden=!shareSupported(); $('shareGuide').textContent=shareSupported()?'「画像を共有」からXやInstagramなど、対応する投稿先を選べます。表示されない場合は画像を保存して投稿してください。':'画像共有に対応していない環境です。画像を保存し、XまたはInstagramで添付してください。'; $('closeShare').focus(); }
+async function nativeShare(){try{await navigator.share({files:[shareFile],text:postText()});}catch(e){if(e.name!=='AbortError'){setMessage('直接共有できませんでした。画像を保存して投稿してください。');showShare();}}}
+$('post').addEventListener('click',async()=>{const err=check();if(err){setMessage(err);return;}if(shareBusy)return;shareBusy=true;const b=$('post');b.disabled=true;setMessage('投稿用画像を準備中…');try{shareURL=await makePng();const raw=atob(shareURL.split(',')[1]);shareFile=new File([Uint8Array.from(raw,c=>c.charCodeAt(0))],'LAST_ZERO_'+(data().title.replace(/[\\/:*?"<>|]/g,'_')||'作品')+'.png',{type:'image/png'});$('sharePreview').src=shareURL;$('xLink').href='https://x.com/intent/tweet?text='+encodeURIComponent(postText());setMessage('');showShare();}catch(e){setMessage('投稿用画像を生成できませんでした。通常のブラウザでお試しください。');}finally{shareBusy=false;b.disabled=false;}});
+$('nativeShare').addEventListener('click',nativeShare);
+$('shareSave').addEventListener('click',()=>{if(!shareURL)return;const a=document.createElement('a');a.href=shareURL;a.download=shareFile.name;document.body.append(a);a.click();a.remove();setMessage('画像を保存してください。上の画像を長押ししても保存できます。');});
+$('closeShare').addEventListener('click',()=>{$('shareOverlay').hidden=true;$('post').focus();setMessage('');});
+$('shareOverlay').addEventListener('click',e=>{if(e.target===$('shareOverlay'))$('closeShare').click();});
+
+applyTheme('black');draw();$('message').textContent='';if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
+</script></body></html>

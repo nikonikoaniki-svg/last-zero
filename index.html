@@ -1,4 +1,5 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ラストゼロメーカー Ver.3.4 | LAST ZERO</title><meta name="description" content="最後の０が、すべてを変える。ラストゼロの作品を作成し、画像として保存・コピー・共有できる無料メーカー。"><meta name="theme-color" content="#ffffff"><link rel="canonical" href="https://nikonikoaniki-svg.github.io/last-zero/">
+<!doctype html>
+<!-- LAST ZERO MAKER | 企画・考案・制作：一条詩紋 | Copyright © 2026 一条詩紋. Rights reserved except as permitted in LICENSE.txt. --><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ラストゼロメーカー Ver.3.8 | LAST ZERO</title><meta name="description" content="最後の０が、すべてを変える。ラストゼロの作品を作成し、画像として保存・コピー・共有できる無料メーカー。"><meta name="author" content="一条詩紋"><meta name="copyright" content="© 2026 一条詩紋"><meta name="theme-color" content="#ffffff"><link rel="canonical" href="https://nikonikoaniki-svg.github.io/last-zero/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="LAST ZERO">
@@ -24,7 +25,7 @@
 header h1{font-size:clamp(12px,3.8vw,21px);min-width:0}header .tools{gap:4px}#help{width:29px;height:29px;padding:0;flex:none;font-size:17px;line-height:1}header .tools button{align-self:center;white-space:nowrap}
 @media(max-width:350px){header{gap:3px;flex-wrap:wrap}header h1{font-size:12px}header .tools{margin-left:auto;gap:3px}header .tools button:not(#help){padding:6px 5px}#help{width:26px;height:26px}}
 .appDialog{width:min(calc(100% - 28px),440px);max-height:85vh;max-height:85dvh;overflow:auto;border:1px solid #b4a99b;border-radius:15px;padding:20px;background:#fffdf7;color:#252522;box-shadow:0 8px 40px #0003}.appDialog::backdrop{background:#0007}.appDialog h2{font-size:19px;margin:0 0 12px}.appDialog p,.appDialog li{font-size:14px;line-height:1.65}.appDialog ol{padding-left:1.5em;margin:10px 0}.appDialog .actions{margin-top:16px}.appDialog .full{width:100%;min-height:40px;border:1px solid #8e8779;border-radius:10px;background:#2e2d2b;color:white;font-weight:700}.appDialog .tip{background:#f3efe5;border-radius:8px;padding:10px}.appDialog .small{font-size:12px;color:#57534b}.fieldrow input[aria-invalid="true"]{border-color:#c92335;box-shadow:0 0 0 1px #c9233533}
-</style></head><body><main><section><header><h1>LAST ZER<span>O</span> MAKER</h1><div class="tools"><button id="sample" type="button">作品例</button><button id="clear" type="button">新規作成</button><button id="help" type="button" aria-label="ラストゼロの作り方" aria-haspopup="dialog">？</button></div></header><div class="fields" aria-label="作品入力欄">
+#rightsButton{display:block;margin:2px auto 0;padding:1px 4px;border:0;background:transparent;color:#625c53;font-size:11px;line-height:1.3;text-decoration:underline;text-underline-offset:2px}#rightsDialog p{font-size:13px;line-height:1.6}#rightsDialog{max-height:85vh;overflow:auto}</style></head><body><main><section><header><h1>LAST ZER<span>O</span> MAKER</h1><div class="tools"><button id="sample" type="button">作品例</button><button id="clear" type="button">新規作成</button><button id="help" type="button" aria-label="ラストゼロの作り方" aria-haspopup="dialog">？</button></div></header><div class="fields" aria-label="作品入力欄">
 <div class="fieldrow"><input id="title" maxlength="36" value="母のアルバム" placeholder="タイトル" aria-label="タイトル"><input id="author" maxlength="28" placeholder="作者名（任意）" aria-label="作者名（任意）"></div>
 <div class="fieldrow"><input id="a1" maxlength="35" value="息子の写真" placeholder="1行目の項目" aria-label="1行目の項目"><input class="num" id="n1" maxlength="18" value="500枚" placeholder="数量・単位" aria-label="1行目の数量・単位"></div>
 <div class="fieldrow"><input id="a2" maxlength="35" value="孫の写真" placeholder="2行目の項目" aria-label="2行目の項目"><input class="num" id="n2" maxlength="18" value="800枚" placeholder="数量・単位" aria-label="2行目の数量・単位"></div>
@@ -41,7 +42,7 @@ header h1{font-size:clamp(12px,3.8vw,21px);min-width:0}header .tools{gap:4px}#he
 <!-- Final item and amount use the same two-column alignment as the preceding rows. Explicit alphabetic baselines avoid platform-specific centering. -->
 <text id="p_last" x="84" y="900" font-size="81" font-weight="800">母自身の写真</text>
 <text id="p_zero" x="932" y="900" text-anchor="end" font-size="88" font-weight="800" fill="#c92335">0</text><text id="p_unit" x="996" y="900" text-anchor="end" font-size="64" font-weight="700" fill="#202124">枚</text>
-<text id="art_hashtag" x="84" y="1026" font-size="38" fill="#5b5c63">#ラストゼロ</text><text id="p_author" x="996" y="1026" font-size="38" text-anchor="end" fill="#5b5c63"></text>
+<text id="art_hashtag" x="84" y="982" font-size="38" fill="#5b5c63">#ラストゼロ</text><text id="p_author" x="996" y="982" font-size="38" text-anchor="end" fill="#5b5c63"></text>
 </svg><img id="previewImage" hidden alt="完成作品（右クリックで画像をコピー）" width="1080" height="1080" draggable="true"></div></section><section><div class="palette" aria-label="背景色を選ぶ" role="group">
       <button type="button" class="colorBtn" data-theme="white" aria-label="白背景" aria-pressed="true" style="--sw:#ffffff"></button>
       <button type="button" class="colorBtn" data-theme="yellow" aria-label="黄色背景" aria-pressed="false" style="--sw:#fff4ce"></button>
@@ -50,8 +51,9 @@ header h1{font-size:clamp(12px,3.8vw,21px);min-width:0}header .tools{gap:4px}#he
       <button type="button" class="colorBtn" data-theme="green" aria-label="緑背景" aria-pressed="false" style="--sw:#e6f2e5"></button>
       <button type="button" class="colorBtn" data-theme="purple" aria-label="紫背景" aria-pressed="false" style="--sw:#f0e7fa"></button>
       <button type="button" class="colorBtn" data-theme="black" aria-label="黒背景" aria-pressed="false" style="--sw:#101010"></button>
-    </div><div class="actions mainActions"><button type="button" id="download" class="primary">画像を保存</button><button type="button" id="copyImage">画像をコピー</button><button type="button" id="post">投稿する</button></div><p id="message" role="status" aria-live="polite">入力が反映されない場合はブラウザで開いてください。</p></section></main><img id="saveImage" hidden alt="保存用作品画像"><div id="shareOverlay" class="shareOverlay" hidden><section class="shareBox" role="dialog" aria-modal="true" aria-labelledby="shareTitle"><h2 id="shareTitle">SNSに投稿する</h2><p id="shareGuide">画像を保存して、投稿先で添付してください。</p><img id="sharePreview" alt="投稿用作品画像"><p class="noteHint">noteに投稿するときは、画像をコピーしてから「noteで書く」を押し、記事に貼り付けてください。</p><div class="actions"><a id="noteLink" class="noteLink" target="_blank" rel="noopener noreferrer" href="https://note.com/intent/post?url=https%3A%2F%2Fnikonikoaniki-svg.github.io%2Flast-zero%2F&amp;hashtags=%E3%83%A9%E3%82%B9%E3%83%88%E3%82%BC%E3%83%AD">noteで書く（#ラストゼロ）</a><button id="shareCopyImage" type="button">画像をコピー</button><button id="nativeShare" type="button" class="primary" hidden>画像を共有</button><button id="shareSave" type="button">画像を保存</button><button id="copy" type="button">本文をコピー</button><a id="xLink" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet">Xで投稿</a><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagramを開く</a></div><p id="shareStatus" role="status" aria-live="polite"></p><button id="closeShare" class="closeShare" type="button">閉じる</button></section></div>
-<dialog id="helpDialog" class="appDialog" aria-labelledby="helpTitle"><h2 id="helpTitle">ラストゼロの作り方</h2><ol><li>タイトルをつける。</li><li>０以外の数量を含む項目を３行並べる。</li><li>最後の項目と単位を入力する。数字は０に固定されています。</li></ol><p class="tip"><strong>創作のコツ</strong><br>最後の０で、前の３行の意味や印象が変わるように考えてみましょう。</p><p>単位や題材は自由です。漢数字、小数、割合、時刻なども使えます。作品例を参考に、まずは自由に作ってみましょう。</p><p class="small">入力内容と背景色は、保存機能が使える同じブラウザに自動保存されます。登録やサーバーへの送信は不要です。</p><form method="dialog"><button class="full" value="close">閉じる</button></form></dialog>
+    </div><div class="actions mainActions"><button type="button" id="download" class="primary">画像を保存</button><button type="button" id="copyImage">画像をコピー</button><button type="button" id="post">投稿する</button></div><p id="message" role="status" aria-live="polite">入力が反映されない場合はブラウザで開いてください。</p><button id="rightsButton" type="button" aria-haspopup="dialog">© 2026 一条詩紋｜利用条件</button></section></main><img id="saveImage" hidden alt="保存用作品画像"><div id="shareOverlay" class="shareOverlay" hidden><section class="shareBox" role="dialog" aria-modal="true" aria-labelledby="shareTitle"><h2 id="shareTitle">SNSに投稿する</h2><p id="shareGuide">画像を保存して、投稿先で添付してください。</p><img id="sharePreview" alt="投稿用作品画像"><p class="noteHint">noteに投稿するときは、画像をコピーしてから「noteで書く」を押し、記事に貼り付けてください。</p><div class="actions"><a id="noteLink" class="noteLink" target="_blank" rel="noopener noreferrer" href="https://note.com/intent/post?url=https%3A%2F%2Fnikonikoaniki-svg.github.io%2Flast-zero%2F&amp;hashtags=%E3%83%A9%E3%82%B9%E3%83%88%E3%82%BC%E3%83%AD">noteで書く（#ラストゼロ）</a><button id="shareCopyImage" type="button">画像をコピー</button><button id="nativeShare" type="button" class="primary" hidden>画像を共有</button><button id="shareSave" type="button">画像を保存</button><button id="copy" type="button">本文をコピー</button><a id="xLink" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet">Xで投稿</a><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagramを開く</a></div><p id="shareStatus" role="status" aria-live="polite"></p><button id="closeShare" class="closeShare" type="button">閉じる</button></section></div>
+<dialog id="helpDialog" class="appDialog" aria-labelledby="helpTitle"><h2 id="helpTitle">ラストゼロの作り方</h2><ol><li>タイトルをつける。</li><li>０以外の数量を含む項目を３行並べる。</li><li>最後の項目と単位を入力する。数字は０に固定されています。</li></ol><p class="tip"><strong>創作のコツ</strong><br>最後の０で、前の３行の意味や印象が変わるように考えてみましょう。</p><p>単位や題材は自由です。漢数字、小数、割合、時刻なども使えます。作品例を参考に、まずは自由に作ってみましょう。</p><p class="tip"><strong>お題カードを作るには</strong><br>最後の項目に「？？？？」と入力し、単位を空欄にすると、表示画像では最後が「0？」になったお題カードを保存・コピーできます。</p><p class="small">考案・制作：一条詩紋。利用者自身の作品の権利は利用者に帰属します。詳しくは画面下の利用条件をご覧ください。</p><p class="small">入力内容と背景色は、保存機能が使える同じブラウザに自動保存されます。登録やサーバーへの送信は不要です。</p><form method="dialog"><button class="full" value="close">閉じる</button></form></dialog>
+<dialog id="rightsDialog" class="appDialog" aria-labelledby="rightsTitle"><h2 id="rightsTitle">利用条件・権利について</h2><p><strong>企画・考案・制作：一条詩紋</strong><br>© 2026 一条詩紋</p><p>1. 本アプリは、個人・団体を問わず、無料で作品の創作、画像の保存・コピー、SNS・ブログ等への投稿、教育活動に利用できます。自身が創作した作品の商用利用も可能です。<br>2. 利用者が独自に創作した作品について成立する著作権は、その権利者に帰属します。本アプリの利用により一条詩紋へ移転することはありません。第三者の作品や収録作例を自作と偽って公開することは認めません。収録作例は本アプリの紹介・鑑賞のため、出典を明示して共有できます。<br>3. 本アプリのプログラム、画面デザイン、ロゴ、画像、説明文等に関して一条詩紋が有する権利を留保します。本アプリを通常利用するために必要な複製を除き、権利者の許諾なく、これらを複製・改変して別のアプリとして公開すること、再配布・販売すること、別サイトで本アプリを無断提供することは認めません。著作権法等により許される利用およびGitHubの利用規約に基づく閲覧・フォーク等はこの限りではありません。<br>4. 作品画像と本文には、利用者が入力した作者名（任意）を表示します。個々の作品に形式考案者・アプリ制作者の氏名を表示する必要はありません。アプリ本体の権利表示を削除したり、公式アプリや考案者になりすましたりしないでください。<br>5. ラストゼロの形式を使った独自の創作、紹介、研究、批評、イベント開催、公式URLへのリンクは自由です。文芸形式のアイデアそのものに排他的な権利を主張するものではありません。<br>6. 本アプリは現状のまま提供されます。入力内容の保存や動作を保証するものではありません。重要な作品は利用者自身で保存してください。</p><p>本条件はオープンソースライセンスではありません。上記の許諾は一条詩紋が保有する権利の範囲に限ります。法令上認められる利用を妨げるものではありません。<br></p><form method="dialog"><button class="full" value="close">閉じる</button></form></dialog>
 <dialog id="confirmDialog" class="appDialog" aria-labelledby="confirmTitle" aria-describedby="confirmText"><h2 id="confirmTitle">新規作成しますか？</h2><p id="confirmText">現在入力している作品が消去されます。</p><form method="dialog" class="actions"><button id="cancelReplace" value="cancel" autofocus>キャンセル</button><button id="confirmReplace" class="primary" value="replace">新規作成</button></form></dialog>
 <script>
 'use strict';
@@ -70,7 +72,8 @@ const samples=[
  ["無罪判決","獄中で過ごした歳月","30年","判決文","50ページ","賠償金","1億円","取り戻せた歳月","年",""],
  ["一人旅","新幹線","往復3万円","ホテル","一泊2万円","食事","ビュッフェ2回","気兼ね","％",""],
  ["ケーキの上","一歳の誕生日","ロウソク1本","二歳の誕生日","ロウソク2本","三歳の誕生日","ロウソク3本","四歳の誕生日のロウソク","本",""],
- ["ダイエット宣言","ランニングシューズ","1足","ジムの年会費","8万円","スポーツウェア","5着","ジムに通った日","日",""]
+ ["ダイエット宣言","ランニングシューズ","1足","ジムの年会費","8万円","スポーツウェア","5着","ジムに通った日","日",""],
+ ["結婚式","招待客","100人","祝電","30通","結婚式の費用","500万円","？？？？","",""]
 ];
 let sampleIndex=0;
 const themes={
@@ -108,7 +111,9 @@ function unitHint(){const rows=[];for(let i=1;i<=3;i++){const v=normalizeQuantit
 function check(){
   const d=data();ids.forEach(k=>$(k).removeAttribute('aria-invalid'));
   const required={title:'タイトル',a1:'1行目の項目',n1:'1行目の数量',a2:'2行目の項目',n2:'2行目の数量',a3:'3行目の項目',n3:'3行目の数量',last:'最後の項目',unit:'最後の単位'};
-  for(const [k,label] of Object.entries(required)){if(!d[k]){$(k).setAttribute('aria-invalid','true');return `${label}を入力してください。`;}}
+  // Explicit question-mark placeholders allow an open-ended quiz with no revealed unit.
+  const isPrompt=/^[?？]+$/.test(d.last);
+  for(const [k,label] of Object.entries(required)){if(k==='unit'&&isPrompt)continue;if(!d[k]){$(k).setAttribute('aria-invalid','true');return `${label}を入力してください。`;}}
   for(let i=1;i<=3;i++){if(!hasNonZero(d['n'+i])){$('n'+i).setAttribute('aria-invalid','true');return `${i}行目には0以外の数量を入力してください（例：3人、二回、0.5kg）。`;}}
   return '';
 }
@@ -118,7 +123,7 @@ function validateAction(){const err=check();if(err){setMessage(err);return false
 // Separate form, single SVG for the preview and PNG export.
 const configs={title:[102,912],a1:[68,622],n1:[64,256],a2:[68,622],n2:[64,256],a3:[68,622],n3:[64,256],last:[81,672],unit:[64,176],author:[38,450]};
 function fit(id,str,size,max){const e=$('p_'+id);e.textContent=str;e.setAttribute('font-size',size);let w=e.getComputedTextLength();if(w>max){size=Math.max(1,Math.floor(size*max/w));e.setAttribute('font-size',size);w=e.getComputedTextLength();}return w;}
-function draw(){const d=data();for(const id of ids){const [size,max]=configs[id];const w=fit(id,d[id],size,max);if(id==='unit')$('p_zero').setAttribute('x',996-w);}queuePreview();}
+function draw(){const d=data();const render={...d};const isPrompt=/^[?？]+$/.test(d.last)&&!d.unit; if(isPrompt)render.unit='?'; for(const id of ids){const [size,max]=configs[id];const value=Object.hasOwn(render,id)?render[id]:d[id];const w=fit(id,value,size,max);if(id==='unit')$('p_zero').setAttribute('x',996-w);}queuePreview();}
 function svgMarkup(){return new XMLSerializer().serializeToString($('art'));}
 async function makePng(){
   const svg=svgMarkup();
@@ -163,6 +168,7 @@ ids.forEach(id=>{const el=$(id);el.addEventListener('input',()=>{el.removeAttrib
 for(let i=1;i<=3;i++)$('n'+i).addEventListener('blur',()=>{const el=$('n'+i);if(el.value.trim()&&!hasNonZero(el.value)){el.setAttribute('aria-invalid','true');setMessage(`${i}行目には0以外の数量を入力してください。`);}else if(el.value.trim()&&unitHint())setMessage(unitHint());});
 document.querySelectorAll('.colorBtn').forEach(btn=>btn.addEventListener('click',()=>{applyTheme(btn.dataset.theme);saveDraft();}));
 $('help').addEventListener('click',()=>$('helpDialog').showModal());
+$('rightsButton').addEventListener('click',()=>$('rightsDialog').showModal());
 function replaceWork(kind){
   const run=()=>{if(kind==='sample'){sampleIndex=(sampleIndex+1)%samples.length;ids.forEach((id,i)=>$(id).value=samples[sampleIndex][i]??'');}else{ids.forEach(id=>$(id).value='');$('title').focus();}ids.forEach(id=>$(id).removeAttribute('aria-invalid'));draw();$('saveImage').hidden=true;setMessage('');saveDraft();};
   if(!isEdited()){run();return;}
@@ -183,7 +189,7 @@ $('download').addEventListener('click', async()=>{
 $('copy').addEventListener('click', async()=>{
   const err=check(); if(err){setMessage(err); return;}
   const d=data();
-  const text=[d.title,`${d.a1}　${d.n1}`,`${d.a2}　${d.n2}`,`${d.a3}　${d.n3}`,`${d.last}　0${d.unit}`,d.author,'#ラストゼロ'].filter(Boolean).join('\n');
+  const text=[d.title,`${d.a1}　${d.n1}`,`${d.a2}　${d.n2}`,`${d.a3}　${d.n3}`,`${d.last}　0${d.unit||(/^[?？]+$/.test(d.last)?'?':'')}`,d.author,'#ラストゼロ'].filter(Boolean).join('\n');
   try{ await navigator.clipboard.writeText(text); setMessage(withHint('本文をコピーしました。')); }
   catch(e){const t=document.createElement('textarea');t.value=text;t.style.position='fixed';t.style.left='-9999px';document.body.append(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch(_){}t.remove();setMessage(ok?'本文をコピーしました。':'コピーできませんでした。');}
 });
